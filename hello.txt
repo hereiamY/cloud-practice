@@ -1,1 +1,3 @@
-hello this is my first cloud practice.
+hello this is my first cloud practice and now i am adding a new line.
+
+hi.this is new line.
